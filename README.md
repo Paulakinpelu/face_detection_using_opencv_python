@@ -50,7 +50,7 @@ Please cite this software using `CITATION.cff`, or:
 @software{akinpelu_face_detection_opencv,
   author = {Akinpelu, Paul},
   title = {Face Detection using OpenCV (Python)},
-  url = {https://github.com/Paulakinpelu/face_detection_using_opencv_python}
+  url = {https://github.com/Paulakinpelu/face_detection_using_opencv_python}, doi = {10.5281/zenodo.25366773}
 }
 ```
 
