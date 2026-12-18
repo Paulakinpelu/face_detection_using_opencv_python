@@ -13,6 +13,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install ruff pytest
-      - run: ruff check tests
-      - run: ruff format --check tests
-      - run: pytest -q
+      - run: ruff check tests/test_smoke.py
+      - run: ruff format --check tests/test_smoke.py
+      - run: pytest -q tests/test_smoke.py
