@@ -57,3 +57,25 @@ Please cite this software using `CITATION.cff`, or:
 ## Licence
 
 MIT — see `LICENSE`.
+
+## Open in Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Paulakinpelu/face_detection_using_opencv_python/blob/main/face_detection_colab.ipynb)
+
+Save back from Colab with **File → Save a copy in GitHub** to this repository, so GitHub remains the single source of truth and duplicate Drive copies are avoided.
+
+## Publication
+
+- Word count: 616 words
+- Coding: included
+- Visualisations: included
+
+Word count visualisation (stated data only):
+
+```text
+616 words | ████████████████████████████████████████████████
+```
+
+### Reference (APA 7th edition)
+
+Akinpelu, P. (2026). *Face detection using OpenCV in Python: A tested headless command-line implementation* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25366773
