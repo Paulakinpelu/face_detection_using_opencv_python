@@ -1,0 +1,59 @@
+# Face Detection using OpenCV (Python)
+
+Author: **Paul Akinpelu** (Burton, United Kingdom)
+
+- Homepage: https://paulakinpelu.github.io/
+- Google Scholar: https://scholar.google.com/citations?user=SHcDA0QAAAAJ&hl=en
+- ORCID: https://orcid.org/0009-0007-4489-5642
+- ResearchGate: https://www.researchgate.net/profile/Paul-Akinpelu
+- Academia.edu: https://salford.academia.edu/PaulAkinpelu
+
+## Overview
+
+Haar-cascade face detection with OpenCV, for still images and video. The scripts run headlessly by default (they write an annotated output file) and can optionally display a window with `--show`.
+
+## Repository structure
+
+| Path | Description |
+|---|---|
+| `face_detection.py` | Detect faces in a still image |
+| `face_detection_video.py` | Detect faces in a video file (or webcam with `--webcam`) |
+| `haarcascade_frontalface_default.xml` | Haar cascade classifier |
+| `image1.jpg`, `image2.jpg`, `image3.jpg` | Sample images |
+| `video1.mp4`, `video2.mp4` | Sample videos |
+| `requirements.txt` | Python dependencies |
+| `CITATION.cff` | Citation metadata |
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+python face_detection.py image3.jpg --output output.jpg
+python face_detection_video.py video1.mp4 --output output.mp4 --max-frames 100
+```
+
+Add `--show` to display the result in a window (requires a display).
+
+## Results
+
+| Item | Stated result |
+|---|---|
+| Detection method | Haar cascade (`haarcascade_frontalface_default.xml`) |
+| Sample inputs | 3 images, 2 videos (listed above) |
+| Quantitative results | _To be added — no metric values were stated in this repository; none have been invented._ |
+
+## Citation
+
+Please cite this software using `CITATION.cff`, or:
+
+```bibtex
+@software{akinpelu_face_detection_opencv,
+  author = {Akinpelu, Paul},
+  title = {Face Detection using OpenCV (Python)},
+  url = {https://github.com/Paulakinpelu/face_detection_using_opencv_python}
+}
+```
+
+## Licence
+
+MIT — see `LICENSE`.
