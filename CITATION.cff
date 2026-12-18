@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Face Detection using OpenCV (Python)"
+authors:
+  - family-names: "Akinpelu"
+    given-names: "Paul"
+    orcid: "https://orcid.org/0009-0007-4489-5642"
+    website: "https://paulakinpelu.github.io/"
+repository-code: "https://github.com/Paulakinpelu/face_detection_using_opencv_python"
+url: "https://paulakinpelu.github.io/"
+license: MIT
+keywords:
+  - face detection
+  - OpenCV
+  - Haar cascade
+  - computer vision
